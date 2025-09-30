@@ -48,6 +48,10 @@ src/ Business logic (authentication, uploads, etc.)
 
 ---
 
+## 📌 Model Diagram [(https://app.eraser.io/workspace/OVnbG5ImPc2sUkQmo40R)](https://app.eraser.io/workspace/OVnbG5ImPc2sUkQmo40R?origin=share)
+
+----
+
 ## ⚙️ Features Implemented  
 
 ✅ **Database Connection** using MongoDB & Mongoose  
@@ -79,27 +83,27 @@ src/ Business logic (authentication, uploads, etc.)
 
 ---
 
-## 📌 How to Run Locally  
+# 📌 How to Run Locally  
 
-1. Clone the repo:  
+## 1. Clone the repo:  
 
    ```bash
    git clone https://github.com/Muhammad-Safwan12/Backend-Projects.git
-````
+```
 
-2. Navigate into the folder:
+## 2. Navigate into the folder:
 
    ```bash
    cd Backend-Projects
-   ```
-   
-3. Install dependencies:
+```
+
+## 3. Install dependencies:
 
    ```bash
    npm install
-   ```
-   
-4. Create a `.env` file and add your credentials:
+```
+
+## 4. Create a `.env` file and add your credentials:
 
    ```env
    MONGO_URI=your_mongo_db_connection
@@ -108,13 +112,12 @@ src/ Business logic (authentication, uploads, etc.)
    JWT_SECRET=your_secret_key
    PORT=5000
    ```
-   
-5. Run the project:
+
+## 5. Run the project:
 
    ```bash
    npm start
    ```
-
 ---
 
 ## 🌟 Learning Journey
@@ -126,20 +129,11 @@ This project reflects my **backend learning journey**, where I explored:
 * Implementing **middlewares** for auth & file uploads
 * Structuring backend projects professionally
 
----
-
 ## 🤝 Contribution
 
 This repo is for learning purposes, but feel free to fork and experiment with it. 🚀
 
----
-
 ## 📬 Contact
 
 👤 **Muhammad Safwan**
-📧 [LinkedIn](https://www.linkedin.com/in/muhammad-safwan12/)
-
-```
-
-
-```
+🔗 [GitHub](https://github.com/Muhammad-Safwan12)
